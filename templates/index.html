@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Analyseur d'emails</title>
+</head>
+<body>
+    <h1>Analyseur d'emails</h1>
+    <form action="/analyser" method="post">
+        <textarea name="email" rows="6" cols="60" placeholder="Écris ton email ici"></textarea><br><br>
+        <input type="submit" value="Analyser">
+    </form>
+
+    
+        <h2>Résultat :</h2>
+        <p>{{ categorie }}</p>
+    
+</body>
+</html>
